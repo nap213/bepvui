@@ -1,9 +1,46 @@
 <!doctype html><html lang=vi><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Bếp vui • Hôm nay ăn gì?</title>
 <style>
 *{box-sizing:border-box}body{background:#fffaf1;color:#35251b;margin:0;font:16px/1.55 system-ui,sans-serif}main{width:min(900px,93%);margin:auto;padding:22px 0 55px}header,section,article,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}header{margin-bottom:18px}strong,h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;margin:0}strong{font-size:29px}small,footer{font-size:14px;color:#715849}section{padding:36px 5%;background:#ffe4c9;border-radius:28px;overflow:hidden}svg{width:33%;transform:rotate(7deg)}h1{font-size:clamp(32px,5vw,55px);line-height:1.15}p{margin:10px 0 18px}button,summary,input{cursor:pointer}button{border:0;background:none;color:inherit;font:inherit;font-weight:650;padding:0}#roll{background:#bb3714;color:white;border-radius:18px;padding:17px 26px;box-shadow:0 4px #75250f;font-size:20px;width:100%}#roll:active{transform:translateY(3px)}#roll:disabled{opacity:.75}nav{margin:22px 0;gap:6px}nav button{flex:1;padding:9px 0;border-radius:14px;background:#f5ecdf;font-size:14px}nav .on{background:#285641;color:white}h2{font-size:28px}article,details{background:white;border:1px solid #ebdfce;border-radius:18px;margin:10px 0;padding:16px 20px}article button{flex:1;text-align:left}article small{display:block;font-weight:500;margin-bottom:3px}article span{font-size:31px;background:#fff3dc;border-radius:16px;padding:7px 11px}input{accent-color:#285641;width:24px;height:24px;flex-shrink:0}article:has(:checked){background:#edf7e9}summary{font-weight:bold}dialog{border:0;border-radius:24px;width:min(470px,94%);color:inherit;padding:26px;background:#fffcf6}dialog::backdrop{background:#27180eb0}dialog button{float:right;font-size:23px;padding:0 10px}li{margin-bottom:6px}footer{margin-top:18px}#count{color:#285641;font-weight:bold}.spin{animation:s .58s ease-out}@keyframes s{to{transform:rotate(367deg)}}@media(max-width:650px){section{position:relative;padding:25px 17px}svg{position:absolute;right:4px;top:6px;width:23%}section div{width:100%}h1{max-width:75%;font-size:30px}p{font-size:14px;max-width:75%}#roll{font-size:17px;padding:15px 4px}article{padding:12px 10px;gap:9px}article span{font-size:24px;padding:6px}nav button{font-size:12px}h2{font-size:23px}header small{font-size:12px}}@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+#fridge{background:#f0f6ec;border-color:#cedfc8;margin-top:18px}
+#fridge summary{display:flex;align-items:center;flex-wrap:wrap;color:#204c38;gap:4px 14px}
+#fridge summary::-webkit-details-marker{display:none}
+#fridge summary:after{content:'+';font-size:22px;margin-left:auto}
+#fridge[open] summary:after{content:'−'}
+#fridge summary span{font-size:19px}
+#fridge label{display:block;margin:16px 0 6px;font-weight:650}
+#food{width:100%;padding:12px;border:1px solid #b6cab2;border-radius:12px;font:inherit;resize:vertical;color:inherit;display:block}
+#fridge button{color:#254f38;background:white;border:1px solid #bfd3bc;padding:9px 13px;border-radius:12px}
+#fridge button:disabled{opacity:.55;cursor:wait}
+#chips,.actions{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 15px}
+#chips button{font-size:14px;padding:5px 11px;border-radius:30px}
+#fridge #ask{background:#24563e;color:white;width:100%;padding:13px;margin-top:12px}
+#photo{position:relative;margin:10px 0}
+#preview{width:100%;object-fit:contain;max-height:240px;background:#e2ecda;border-radius:14px}
+#removePhoto{position:absolute;right:8px;top:8px}
+#privacy,#feedback{display:block;font-size:14px;color:#415642}
+#feedback:not(:empty){margin-top:12px;font-weight:600}
+#suggestions details{padding:14px;overflow-wrap:anywhere}
+#suggestions small{display:block;color:#33593e;margin-top:5px}
+#suggestions ul,#suggestions ol{padding-left:22px}
+#fridge :focus-visible{outline:3px solid #bd451b}
+@media(max-width:620px){#fridge summary small{order:3;width:100%;font-weight:400}#fridge{padding:14px}.actions button{font-size:14px;flex:auto}}
 </style><main><header><strong>✿ Bếp vui</strong><small id=dateText></small></header>
 <section><div><h1>Hôm nay ăn gì?</h1><p>4 bữa cho một ngày bận rộn. Mỗi món chỉ mất 3–20 phút.</p><button id=roll>⟳　Quay thực đơn hôm nay</button></div>
 <svg viewBox="0 0 250 210" aria-hidden="true"><g stroke="#422719" stroke-width="4" stroke-linecap="round"><path fill="#fbac27" d="M20 38l5 14 14 5-14 4-5 15-5-15-13-4 13-5zM214 6l4 13 14 4-14 5-4 13-5-13-12-5 12-4z"/><path fill="#fffdf3" d="M53 62C43 4 132-3 157 34S241 48 225 109C268 171 198 196 162 181S94 222 62 182C-16 173 8 91 53 62Z"/><circle cx="124" cy="104" r="58" fill="#ffbd23"/><path d="M89 81q6-12 20-15" stroke="white" stroke-width="8"/><path d="M102 99v8m43-8v8m-32 7q10 17 21 0" fill="none"/><path stroke="#ef7248" stroke-width="8" d="M86 116h9m57 0h9"/></g></svg></section>
+<details id="fridge">
+<summary><span>✦　Tủ lạnh của em</span><small>Nhập nguyên liệu hoặc chụp ảnh</small></summary>
+<label for="food">Trong bếp có gì?</label>
+<textarea id="food" maxlength="700" rows="2" placeholder="Ví dụ 150 g ức gà, 2 trứng, cơm nguội và cà rốt"></textarea>
+<div id="chips"></div>
+<div class="actions"><button id="snap">📷 Chụp tủ lạnh</button><button id="pick">Chọn ảnh</button></div>
+<input type="file" accept="image/*" capture="environment" id="camera" hidden>
+<input type="file" accept="image/*" id="library" hidden>
+<div id="photo" hidden><img alt="Ảnh đã chọn để nhận diện" id="preview"><button id="removePhoto">Bỏ ảnh</button></div>
+<small id="privacy">Ảnh chỉ gửi đến Gemini khi bấm nhận diện. Tránh chụp thông tin riêng tư. Bếp Vui không lưu ảnh. Khi gợi ý món, Gemini chỉ nhận danh sách nguyên liệu.</small>
+<button id="ask">✦　Gợi ý món với Gemini</button>
+<div id="feedback" role="status"></div>
+<div id="suggestions"></div>
+</details>
 <nav id=tabs aria-label="Thực đơn mẫu"></nav><div class=line><h2 id=heading>Thực đơn hôm nay</h2><small id=count aria-live=polite></small></div><small id=hint>Chạm tên món để xem công thức. Tích ô khi ăn xong.</small><div id=cards></div>
 <details><summary>Đi siêu thị mua gì?</summary><p>Chọn theo thực đơn đã quay. Mở từng món để xem lượng cần mua cho một người.</p><ul><li>Đạm dễ dùng nhiều bữa gồm ức gà, trứng, tôm bóc vỏ đông lạnh, đậu hũ, sữa tươi và sữa chua.</li><li>Mua gạo, khoai lang, bánh mì sandwich và yến mạch để đổi bữa.</li><li>Dưa leo, cà chua, cà rốt, bông cải, chuối và cam dùng được cho nhiều món.</li><li>Nếu không có sữa chua Hy Lạp, dùng sữa chua không đường thông thường. Có thể thay hạt điều bằng đậu phộng rang nếu không dị ứng.</li></ul></details>
 <details><summary>Chuẩn bị nhanh trước giờ học</summary><p>Nấu cơm và luộc khoai trước. Dùng rau đã rửa, thịt thái mỏng hoặc rau đông lạnh để tiết kiệm thời gian. Thời gian gợi ý tính khi đã có sẵn cơm, khoai chín và ức gà chín xé nếu món cần.</p>Khẩu phần cho một người. Cơm và khoai cân lúc chín. Thịt, cá, tôm cân phần ăn được trước khi nấu, trừ khi ghi rõ đã chín. Dùng thêm tiêu, chanh, tỏi hoặc nước mắm vừa miệng.</details>
@@ -59,4 +96,116 @@ setTimeout(()=>{let options=Array.from({length:7},(_,i)=>plan(i).map((id,j)=>don
 if(options.length)meals=options[Math.floor(Math.random()*options.length)]
 busy=false;logo.classList.remove('spin');save();draw()},600)}
 init();setInterval(init,30000);window.onfocus=init
+;(()=>{
+const field=$('food'),results=$('suggestions'),status=$('feedback'),ask=$('ask'),preview=$('preview')
+let jpeg='',waiting=false
+function node(parent,tag,value){
+  const el=document.createElement(tag)
+  if(value!==undefined)el.textContent=value
+  parent.append(el)
+  return el
+}
+function lock(value){
+  waiting=value
+  field.disabled=value
+  for(const button of $('fridge').querySelectorAll('button'))button.disabled=value
+  ask.textContent=value?'Đang xử lý…':jpeg?'✦　Nhận diện nguyên liệu':'✦　Gợi ý món với Gemini'
+}
+function resetOutput(){status.textContent='';results.replaceChildren()}
+field.oninput=resetOutput
+function merge(items){
+  const joined=[...new Set([...field.value.split(/[,;\n]/),...items].map(x=>x.trim().toLowerCase()).filter(Boolean))].join(', ')
+  if(joined.length>700){status.textContent='Danh sách quá dài. Rút gọn rồi thử lại.';return false}
+  field.value=joined
+  resetOutput()
+  return true
+}
+for(const item of ['Ức gà','Trứng','Tôm','Khoai lang','Sandwich','Sữa tươi']){
+  node($('chips'),'button','+ '+item).onclick=()=>merge([item])
+}
+function remove(){
+  jpeg=''
+  preview.removeAttribute('src')
+  $('photo').hidden=true
+  lock(false)
+}
+$('removePhoto').onclick=()=>{remove();resetOutput()}
+for(const [trigger,id] of [['snap','camera'],['pick','library']]){
+  $(trigger).onclick=()=>$(id).click()
+  $(id).onchange=async e=>{
+    const file=e.target.files[0]
+    e.target.value=''
+    if(!file||waiting)return
+    resetOutput();remove()
+    if(!file.type.startsWith('image/')||file.size>20000000){status.textContent='Chọn ảnh dưới 20 MB.';return}
+    lock(true)
+    const url=URL.createObjectURL(file)
+    try{
+      const img=new Image()
+      img.src=url
+      await img.decode()
+      const ratio=Math.min(1,1280/Math.max(img.naturalWidth,img.naturalHeight))
+      const canvas=document.createElement('canvas')
+      canvas.width=Math.max(1,Math.round(img.naturalWidth*ratio))
+      canvas.height=Math.max(1,Math.round(img.naturalHeight*ratio))
+      canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height)
+      const src=canvas.toDataURL('image/jpeg',0.8)
+      if(src.length>2200000||!src.startsWith('data:image/jpeg;base64,'))throw Error()
+      jpeg=src.split(',')[1]
+      preview.src=src
+      $('photo').hidden=false
+      status.textContent='Kiểm tra ảnh rồi bấm nhận diện. Ảnh chưa được gửi.'
+    }catch{status.textContent='Không đọc được ảnh. Hãy chọn ảnh JPG hoặc PNG.'}
+    finally{URL.revokeObjectURL(url);lock(false)}
+  }
+}
+function render(r,i){
+  const card=node(results,'details')
+  card.open=i===0
+  const head=node(card,'summary',r.name)
+  node(head,'small',Math.round(r.minutes)+' phút · ≈ '+Math.round(r.kcal)+' kcal · ≈ '+Math.round(r.protein*10)/10+' g protein')
+  for(const [label,type,items] of [['Nguyên liệu cho 1 người','ul',r.ingredients],['Cách làm','ol',r.steps]]){
+    node(card,'b',label)
+    const list=node(card,type)
+    for(const s of items)node(list,'li',s)
+  }
+}
+function local(){
+  const norm=s=>' '+s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d').replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim()+' '
+  const input=norm(field.value)
+  const keys=['ức gà','gà','trứng','tôm','khoai lang','sữa chua','sữa tươi','sandwich','bánh mì','bơ','táo','yến mạch','gạo','cơm','heo','cá','đậu hũ','đậu phụ','chuối','bông cải','cà chua','dưa leo','xoài','bắp','cam','ổi','cà rốt','thịt','rong biển'].filter(k=>input.includes(norm(k)))
+  const matches=db.map(([emoji,name,,ingredients],id)=>{
+    const s=norm(name+' '+ingredients)
+    return {emoji,name,id,score:keys.filter(k=>s.includes(norm(k==='đậu phụ'?'đậu hũ':k==='gạo'?'cơm':k))).length}
+  }).filter(x=>x.score).sort((a,b)=>b.score-a.score).slice(0,3)
+  if(matches.length){
+    node(results,'p','Món gần khớp từ 21 công thức có sẵn. Có thể cần mua thêm nguyên liệu.')
+    for(const m of matches)node(results,'button',m.emoji+' '+m.name).onclick=()=>showFood(m.id)
+  }
+}
+ask.onclick=async()=>{
+  if(waiting)return
+  resetOutput()
+  if(!jpeg&&!field.value.trim()){status.textContent='Nhập nguyên liệu hoặc chọn một ảnh trước nhé.';field.focus();return}
+  lock(true)
+  status.textContent=jpeg?'Đang xem ảnh tủ lạnh…':'Đang tìm món cho một người…'
+  try{
+    const response=await fetch('/api/kitchen',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(jpeg?{action:'scan',image:jpeg}:{action:'cook',food:field.value.trim()}),signal:AbortSignal.timeout(48000)})
+    const data=await response.json()
+    if(!response.ok){status.textContent=data.error||'Chưa thể kết nối Gemini.';if(!jpeg)local();return}
+    if(jpeg){
+      if(!data.foods.length){status.textContent='Không thấy rõ nguyên liệu. Thử ảnh khác hoặc bỏ ảnh và nhập tay.';return}
+      if(!merge(data.foods))return
+      remove()
+      status.textContent='Đã đọc ảnh. Sửa tên, thêm số lượng nếu cần rồi bấm gợi ý món.'
+      field.focus()
+    }else{
+      status.textContent=data.recipes.length?'Dinh dưỡng ước tính cho 1 khẩu phần, có thể thay đổi theo lượng thực tế. Kiểm tra dị ứng và độ tươi trước khi nấu.':'Chưa có món phù hợp. Thử thêm nguyên liệu.'
+      data.recipes.forEach(render)
+    }
+  }catch{status.textContent='Chưa kết nối được Gemini. Kiểm tra mạng và thử lại.';if(!jpeg)local()}
+  finally{lock(false)}
+}
+})()
 </script></html>
