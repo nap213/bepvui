@@ -1,0 +1,62 @@
+<!doctype html><html lang=vi><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Bếp vui • Hôm nay ăn gì?</title>
+<style>
+*{box-sizing:border-box}body{background:#fffaf1;color:#35251b;margin:0;font:16px/1.55 system-ui,sans-serif}main{width:min(900px,93%);margin:auto;padding:22px 0 55px}header,section,article,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}header{margin-bottom:18px}strong,h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;margin:0}strong{font-size:29px}small,footer{font-size:14px;color:#715849}section{padding:36px 5%;background:#ffe4c9;border-radius:28px;overflow:hidden}svg{width:33%;transform:rotate(7deg)}h1{font-size:clamp(32px,5vw,55px);line-height:1.15}p{margin:10px 0 18px}button,summary,input{cursor:pointer}button{border:0;background:none;color:inherit;font:inherit;font-weight:650;padding:0}#roll{background:#bb3714;color:white;border-radius:18px;padding:17px 26px;box-shadow:0 4px #75250f;font-size:20px;width:100%}#roll:active{transform:translateY(3px)}#roll:disabled{opacity:.75}nav{margin:22px 0;gap:6px}nav button{flex:1;padding:9px 0;border-radius:14px;background:#f5ecdf;font-size:14px}nav .on{background:#285641;color:white}h2{font-size:28px}article,details{background:white;border:1px solid #ebdfce;border-radius:18px;margin:10px 0;padding:16px 20px}article button{flex:1;text-align:left}article small{display:block;font-weight:500;margin-bottom:3px}article span{font-size:31px;background:#fff3dc;border-radius:16px;padding:7px 11px}input{accent-color:#285641;width:24px;height:24px;flex-shrink:0}article:has(:checked){background:#edf7e9}summary{font-weight:bold}dialog{border:0;border-radius:24px;width:min(470px,94%);color:inherit;padding:26px;background:#fffcf6}dialog::backdrop{background:#27180eb0}dialog button{float:right;font-size:23px;padding:0 10px}li{margin-bottom:6px}footer{margin-top:18px}#count{color:#285641;font-weight:bold}.spin{animation:s .58s ease-out}@keyframes s{to{transform:rotate(367deg)}}@media(max-width:650px){section{position:relative;padding:25px 17px}svg{position:absolute;right:4px;top:6px;width:23%}section div{width:100%}h1{max-width:75%;font-size:30px}p{font-size:14px;max-width:75%}#roll{font-size:17px;padding:15px 4px}article{padding:12px 10px;gap:9px}article span{font-size:24px;padding:6px}nav button{font-size:12px}h2{font-size:23px}header small{font-size:12px}}@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+</style><main><header><strong>✿ Bếp vui</strong><small id=dateText></small></header>
+<section><div><h1>Hôm nay ăn gì?</h1><p>4 bữa cho một ngày bận rộn. Mỗi món chỉ mất 3–20 phút.</p><button id=roll>⟳　Quay thực đơn hôm nay</button></div>
+<svg viewBox="0 0 250 210" aria-hidden="true"><g stroke="#422719" stroke-width="4" stroke-linecap="round"><path fill="#fbac27" d="M20 38l5 14 14 5-14 4-5 15-5-15-13-4 13-5zM214 6l4 13 14 4-14 5-4 13-5-13-12-5 12-4z"/><path fill="#fffdf3" d="M53 62C43 4 132-3 157 34S241 48 225 109C268 171 198 196 162 181S94 222 62 182C-16 173 8 91 53 62Z"/><circle cx="124" cy="104" r="58" fill="#ffbd23"/><path d="M89 81q6-12 20-15" stroke="white" stroke-width="8"/><path d="M102 99v8m43-8v8m-32 7q10 17 21 0" fill="none"/><path stroke="#ef7248" stroke-width="8" d="M86 116h9m57 0h9"/></g></svg></section>
+<nav id=tabs aria-label="Thực đơn mẫu"></nav><div class=line><h2 id=heading>Thực đơn hôm nay</h2><small id=count aria-live=polite></small></div><small id=hint>Chạm tên món để xem công thức. Tích ô khi ăn xong.</small><div id=cards></div>
+<details><summary>Đi siêu thị mua gì?</summary><p>Chọn theo thực đơn đã quay. Mở từng món để xem lượng cần mua cho một người.</p><ul><li>Đạm dễ dùng nhiều bữa gồm ức gà, trứng, tôm bóc vỏ đông lạnh, đậu hũ, sữa tươi và sữa chua.</li><li>Mua gạo, khoai lang, bánh mì sandwich và yến mạch để đổi bữa.</li><li>Dưa leo, cà chua, cà rốt, bông cải, chuối và cam dùng được cho nhiều món.</li><li>Nếu không có sữa chua Hy Lạp, dùng sữa chua không đường thông thường. Có thể thay hạt điều bằng đậu phộng rang nếu không dị ứng.</li></ul></details>
+<details><summary>Chuẩn bị nhanh trước giờ học</summary><p>Nấu cơm và luộc khoai trước. Dùng rau đã rửa, thịt thái mỏng hoặc rau đông lạnh để tiết kiệm thời gian. Thời gian gợi ý tính khi đã có sẵn cơm, khoai chín và ức gà chín xé nếu món cần.</p>Khẩu phần cho một người. Cơm và khoai cân lúc chín. Thịt, cá, tôm cân phần ăn được trước khi nấu, trừ khi ghi rõ đã chín. Dùng thêm tiêu, chanh, tỏi hoặc nước mắm vừa miệng.</details>
+<details><summary>Ăn thế nào vào ngày tập?</summary><p>Có thể chuyển bữa phụ sang gần giờ tập nếu thấy dễ chịu. Nếu tập nặng hoặc còn đói, thêm nửa chén cơm hoặc một quả chuối và một ly sữa. Đây là khẩu phần tham khảo, không phải giới hạn ăn.</p>Nếu thường xuyên mệt, tập xuống sức hoặc kinh nguyệt thất thường, ngừng cắt khẩu phần và trao đổi với bác sĩ. Kiểm tra thành phần nếu dị ứng thực phẩm.</details>
+<footer id=note>Tiến độ chỉ lưu trên trình duyệt này nếu được phép. Mỗi ngày bắt đầu một lượt mới.</footer></main>
+<dialog id=recipe><button aria-label="Đóng" onclick="recipe.close()">×</button><div id=bodyText></div></dialog>
+<script>
+const db=`🥣|Yến mạch chuối bơ đậu phộng|5|50 g yến mạch ăn liền, 200 ml sữa tươi, 1 quả chuối, 15 g bơ đậu phộng|Hâm ấm sữa, khuấy cùng yến mạch và để mềm 3 phút. Thêm chuối cắt lát và bơ đậu phộng.
+🍳|Sandwich trứng bơ|10|80 g bánh mì sandwich, 2 trứng, 60 g quả bơ, 1 cà chua, 1 thìa cà phê dầu|Chiên trứng chín đều. Dằm bơ phết bánh, kẹp trứng và cà chua thái lát.
+🍠|Khoai lang, trứng và sữa|12|200 g khoai lang luộc, 2 trứng, 200 ml sữa tươi|Luộc trứng đến chín hẳn khoảng 10 phút. Hâm khoai, ăn cùng trứng và uống sữa.
+🥭|Sữa chua xoài yến mạch|5|170 g sữa chua Hy Lạp không đường, 150 g xoài, 45 g yến mạch ăn liền, 15 g hạt điều|Cắt xoài hạt lựu. Trộn sữa chua với yến mạch, thêm xoài và hạt đập dập.
+🥪|Sandwich gà xé|7|90 g bánh mì sandwich, 70 g ức gà chín xé, 100 g dưa leo, 15 g mayonnaise, 1 quả cam|Hâm nóng gà. Kẹp cùng dưa leo và sốt vào bánh, ăn thêm cam.
+🍚|Cơm trứng rong biển|10|170 g cơm, 2 trứng, 1 lá rong biển, 100 g dưa leo, 1 thìa cà phê dầu, 10 g mè|Đảo trứng với dầu cho chín. Trộn cơm nóng với trứng, rong biển vụn và mè, ăn kèm dưa leo.
+🥜|Sandwich chuối và sữa đậu|4|70 g bánh mì nguyên cám, 20 g bơ đậu phộng, 1 chuối nhỏ, 250 ml sữa đậu nành không đường|Phết bơ đậu phộng lên bánh, xếp chuối lát và dùng với sữa.
+🍗|Cơm gà áp chảo chanh tỏi|15|180 g cơm, 120 g ức gà, 200 g bông cải, 2 thìa cà phê dầu, chanh, tỏi|Hấp bông cải 5 phút. Thái mỏng gà, áp chảo với dầu và tỏi đến chín kỹ. Vắt chanh và dùng với cơm.
+🍤|Cơm tôm xào bông cải|15|180 g cơm, 130 g tôm bóc vỏ, 150 g bông cải, 1 củ cà rốt nhỏ, 2 thìa cà phê dầu, 1 tép tỏi|Cắt nhỏ bông cải và thái mỏng cà rốt, luộc sơ 3 phút. Phi tỏi với dầu, xào tôm đến khi thịt chín đục đều. Cho rau vào đảo thêm 2 phút, ăn với cơm.
+🍅|Cơm đậu hũ sốt thịt bằm|15|170 g cơm, 150 g đậu hũ, 60 g thịt heo nạc bằm, 200 g cà chua, 1 thìa cà phê dầu|Xào thịt chín kỹ. Thêm cà chua xắt nhỏ và chút nước, dằm mềm rồi cho đậu hũ vào om 5 phút. Ăn với cơm.
+🐟|Cơm cá basa sốt gừng|18|180 g cơm, 150 g phi lê basa, 200 g cải thìa, 2 thìa cà phê dầu, gừng|Áp chảo cá với dầu, thêm gừng sợi và ít nước, đậy đến khi cá chín kỹ. Luộc cải thìa và ăn cùng cơm.
+🍤|Cơm tôm trứng rau củ|15|180 g cơm, 100 g tôm bóc vỏ, 1 trứng, 180 g rau củ hỗn hợp, 2 thìa cà phê dầu|Xào rau củ và tôm đến chín. Thêm trứng đánh tan, đảo chín rồi cho cơm vào rang nóng đều.
+🥬|Cơm heo nạc xào cải|15|180 g cơm, 120 g thịt heo nạc, 200 g cải ngọt, 2 thìa cà phê dầu, tỏi|Phi tỏi, cho heo thái mỏng vào xào chín kỹ. Thêm cải cắt khúc, đảo mềm rồi dọn với cơm.
+🥪|Sandwich ức gà trứng|10|90 g bánh mì sandwich, 70 g ức gà chín xé, 1 trứng, 1 quả cà chua, nửa quả dưa leo, 10 g mayonnaise|Hâm nóng gà. Chiên trứng chín đều trên chảo chống dính. Phết sốt lên bánh, kẹp gà và trứng với vài lát cà chua và dưa leo. Ăn phần rau còn lại kèm bánh.
+🍎|Táo, sữa chua và hạt|3|1 táo, 100 g sữa chua không đường, 15 g hạt điều|Rửa và thái táo, trộn với sữa chua rồi rắc hạt.
+🍌|Chuối và sữa đậu nành|3|1 chuối, 250 ml sữa đậu nành không đường, 10 g đậu phộng|Ăn chuối cùng đậu phộng rang và uống sữa.
+🍊|Cam và bánh mì bơ đậu|4|1 cam, 40 g bánh mì sandwich, 15 g bơ đậu phộng|Phết bơ lên bánh và ăn cùng cam tách múi.
+🥛|Sinh tố chuối cacao|5|1 chuối, 200 ml sữa tươi, 5 g cacao không đường|Xay nhuyễn tất cả hoặc dằm chuối rồi khuấy với sữa và cacao.
+🍐|Ổi và sữa chua hạt điều|4|150 g ổi, 100 g sữa chua không đường, 15 g hạt điều|Rửa ổi, cắt miếng, ăn kèm sữa chua và hạt.
+🥑|Bơ dằm sữa chua|3|100 g quả bơ, 120 g sữa chua không đường|Dằm bơ vừa phải, trộn với sữa chua lạnh.
+🌽|Bắp và sữa tươi|5|120 g hạt bắp chín, 200 ml sữa tươi|Hâm nóng bắp với chút nước, để ráo và dùng với sữa.`.split('\n').map(x=>x.split('|'))
+const $=id=>document.getElementById(id), labels=['Sáng','Trưa','Bữa phụ','Tối'],plan=i=>[i,i+7,i+14,7+(i+3)%7]
+let key='',meals,done,view=-1,busy=false
+function save(){try{localStorage.setItem(key,JSON.stringify([meals,done]))}catch{$('note').textContent='Trình duyệt đang chặn lưu. Tiến độ sẽ mất khi tải lại.'}}
+function init(){
+let d=new Date(),k='bep-v1-'+d.toDateString()
+if(k===key)return
+key=k;view=-1;meals=plan((d.getDay()+6)%7);done=[false,false,false,false]
+try{let v=localStorage.getItem(k);if(v)[meals,done]=JSON.parse(v)}catch{}
+$('dateText').textContent=d.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'long'})
+draw()}
+function draw(){
+let today=view<0,arr=today?meals:plan(view),n=done.filter(Boolean).length
+$('tabs').innerHTML=['Hôm nay',1,2,3,4,5,6,7].map((x,i)=>'<button aria-label="'+(i?'Mẫu '+i:x)+'" class="'+(view===i-1?'on':'')+'" onclick="choose('+(i-1)+')">'+x+'</button>').join('')
+$('heading').textContent=today?'Thực đơn hôm nay':'Thực đơn mẫu '+(view+1)
+$('count').textContent=today?n+'/4 bữa đã ăn':'4 bữa'
+$('roll').disabled=busy||n===4
+$('roll').textContent=busy?'Đang quay…':n===4?'✓ Đã ăn đủ 4 bữa':n?'⟳　Quay các bữa còn lại':'⟳　Quay thực đơn hôm nay'
+$('hint').textContent=today?'Chạm tên món để xem công thức. Tích ô khi ăn xong.':'Chạm tên món để xem công thức. Nút quay áp dụng cho hôm nay.'
+$('cards').innerHTML=arr.map((id,i)=>{let [e,t,m]=db[id];return '<article><span>'+e+'</span><button onclick="showFood('+id+')"><small>'+labels[i]+' · '+m+' phút</small>'+t+' ›</button>'+(today?'<input type=checkbox aria-label="Đã ăn '+labels[i]+'" '+(done[i]?'checked':'')+' onchange="mark('+i+',this.checked)">':'')+'</article>'}).join('')}
+function choose(i){if(!busy){view=i;draw()}}
+function mark(i,v){done[i]=v;save();draw()}
+function showFood(i){let [e,t,m,a,b]=db[i];$('bodyText').innerHTML='<small>'+e+'　1 người · '+m+' phút</small><h2>'+t+'</h2><h3>Nguyên liệu</h3><ul><li>'+a.split(', ').join('</li><li>')+'</li></ul><h3>Cách làm</h3>'+b+'<p><small>Cơm, khoai tính khi chín. Thịt và cá tính khi sống, trừ khi ghi khác.</small></p>';$('recipe').showModal()}
+$('roll').onclick=()=>{init();view=-1;busy=true;let logo=document.querySelector('svg');logo.classList.add('spin');draw()
+setTimeout(()=>{let options=Array.from({length:7},(_,i)=>plan(i).map((id,j)=>done[j]?meals[j]:id)).filter(a=>a[1]!==a[3]&&a.every((id,j)=>done[j]||meals[j]!==id))
+if(options.length)meals=options[Math.floor(Math.random()*options.length)]
+busy=false;logo.classList.remove('spin');save();draw()},600)}
+init();setInterval(init,30000);window.onfocus=init
+</script></html>
